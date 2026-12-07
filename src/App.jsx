@@ -1,26 +1,19 @@
-import './App.css'
-import HeroSection from './components/HeroSection'
-import Navbar from './components/Navbar'
-
-function App(params) {
-  let myName = "Ahmed"
-  let data ={
-    name: "Ahmed",
-    age: 19,
-    course: "WMA"
-  }
+import React from "react";
+import Header from "./components/Header";
+import HeroSection from "./components/HeroSection";
+import Card from "./components/Card";
+const App = () => {
   return (
     <>
-    <h1> Home Page </h1>
-    <Navbar /> 
-    <HeroSection/>
-    
+      <Header />
+      <HeroSection />
+      <div>
+        <Card />
+        <Card />
+        <Card />
+      </div>
+    </>
+  );
+};
 
-    <h1 style={ {color : 'red', backgroundColor: 'blue' }}> Name :  { data.name } </h1>
-    <p className="heading"> Age : { data.age }</p>
-    <h1>Course { data.course  } </h1>
-     </>
-  )
-}
-export default App 
-
+export default App;
